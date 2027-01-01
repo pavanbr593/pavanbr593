@@ -16,10 +16,6 @@
   <h1>Hi There, I'm Pavan </h1>
 </div>
 
-<div align="center">
-  <img src="./assets/social.gif" width="350" height="350"/>
-</div>
-
 <h3 align="center">AI/ML Engineer & Researcher</h3>
 
 <div align="center">
